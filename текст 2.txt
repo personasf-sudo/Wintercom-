@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Винтерком — ж/д перевозки с температурным режимом Москва → Республика Саха (Якутия)</title>
+  <meta name="description" content="Винтерком: универсальные 20–40', рефконтейнеры 40', вагоны-термосы (универсальные: заморозка, плюс). Экспресс 2×нед (~14 суток) и повагонно ежедневно (~25 дней).">
+  <meta name="theme-color" content="#0b3aa3">
+  <style>
+    :root{--bg:#0a1024;--surface:#0f172a;--surface-2:#111827;--text:#e6eefc;--muted:#9fb3d3;--brand:#0b3aa3;--brand-2:#e11d48;--ice:#8bd2ff;--card:#0b1220;--ring:#60a5fa;--shadow:0 10px 30px rgba(2,6,23,.6)}
+    @media (prefers-color-scheme:light){:root{--bg:#f7fbff;--surface:#fff;--surface-2:#f1f5f9;--text:#0b1220;--muted:#4b5563;--card:#fff;--shadow:0 10px 30px rgba(2,6,23,.08)}}
+    *{box-sizing:border-box}html,body{height:100%;scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Arial;line-height:1.6;color:var(--text);background:radial-gradient(1200px 500px at 10% -10%, rgba(99,102,241,.18), transparent),radial-gradient(800px 400px at 90% 0%, rgba(14,165,233,.18), transparent),var(--bg)}
+    :focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+    .container{width:min(1100px,92%);margin-inline:auto}
+    .section{padding:5rem 0}.section.alt{background:linear-gradient(180deg, rgba(99,102,241,.08), transparent)}
+    .site-header{position:sticky;top:0;z-index:1000;background:rgba(11,18,32,.65);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid rgba(96,165,250,.2)}
+    .header-inner{display:flex;justify-content:space-between;align-items:center;padding:.75rem 0}
+    .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--text);text-decoration:none}
+    .brand svg{border-radius:8px}
+    .nav .menu{display:flex;gap:1rem;list-style:none;padding:0;margin:0}
+    .nav a{text-decoration:none;color:var(--muted);padding:.5rem .75rem;border-radius:.5rem}
+    .nav a:hover{color:var(--text);background:rgba(96,165,250,.12)}
+    .nav-toggle{display:none;background:none;border:1px solid rgba(148,163,184,.25);border-radius:.6rem;padding:.4rem .6rem;color:var(--text)}
+    @media (max-width:800px){
+      .nav-toggle{display:block}
+      .nav .menu{position:absolute;right:4%;top:64px;flex-direction:column;gap:.25rem;padding:.5rem;background:var(--surface);border:1px solid rgba(148,163,184,.2);border-radius:.8rem;box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .25s ease}
+      .nav .menu.open{max-height:260px}
+    }
+    .hero{position:relative}
+    .hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+    .hero h1{font-size:clamp(2rem,2.6vw + 1rem,3.2rem);line-height:1.1;margin:0 0 1rem}
+    .accent{background:linear-gradient(90deg,var(--brand-2),var(--ice));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:clamp(1.05rem,.6vw + .9rem,1.2rem);color:var(--muted);max-width:60ch}
+    .cta{display:flex;gap:.75rem;margin-top:1.25rem;flex-wrap:wrap}
+    .badge{display:inline-block;border:1px solid rgba(99,102,241,.35);padding:.35rem .6rem;border-radius:999px;margin:.35rem .35rem 0 0;font-size:.9rem;color:var(--muted)}
+    .hero-badges{margin-top:1rem}
+    .grid.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+    .card{background:linear-gradient(180deg, rgba(148,163,184,.09), rgba(148,163,184,.04));border:1px solid rgba(148,163,184,.18);border-radius:1rem;padding:1.25rem;box-shadow:var(--shadow)}
+    .icon{font-size:1.6rem}
+    @media (max-width:960px){.grid.features{grid-template-columns:1fr}}
+    .equip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+    .equip{background:var(--card);border:1px solid rgba(96,165,250,.22);border-radius:.9rem;padding:1rem}
+    .muted{color:var(--muted);margin-top:-.2rem}
+    .specs{margin:.6rem 0 0;padding-left:1.1rem}
+    @media (max-width:960px){.equip-grid{grid-template-columns:1fr}}
+    .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+    .chip{background:rgba(14,165,233,.14);border:1px solid rgba(14,165,233,.35);padding:.35rem .6rem;border-radius:999px}
+    .grid.speeds{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    @media (max-width:960px){.grid.speeds{grid-template-columns:1fr}}
+    .map-wrap{border:1px solid rgba(96,165,250,.3);border-radius:1rem;overflow:hidden;background:var(--surface-2);box-shadow:var(--shadow)}
+    .map-wrap svg{display:block;width:100%;height:auto}
+    .form{display:grid;gap:.7rem;max-width:760px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+    .field{display:grid;gap:.35rem}
+    input,select,textarea{width:100%;padding:.7rem .85rem;border-radius:.7rem;border:1px solid rgba(148,163,184,.35);background:var(--surface);color:var(--text)}
+    label{font-weight:600}
+    .form-note{color:var(--muted);font-size:.9rem;margin:.4rem 0 0}
+    .form-status{margin-top:.5rem}
+    @media (max-width:720px){.row{grid-template-columns:1fr}}
+    .btn{display:inline-block;padding:.7rem 1rem;text-decoration:none;border-radius:.8rem;border:1px solid transparent}
+    .btn-primary{background:linear-gradient(90deg,var(--brand-2),var(--brand));color:#fff;font-weight:800}
+    .btn-outline{background:transparent;color:var(--text);border-color:rgba(96,165,250,.45)}
+    .btn-outline:hover{background:rgba(96,165,250,.12)}
+    .site-footer{padding:2rem 0;border-top:1px solid rgba(96,165,250,.2);background:rgba(2,6,23,.25)}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+    .social{display:flex;gap:.8rem;list-style:none;padding:0;margin:0}
+    .social a{color:var(--muted);text-decoration:none}
+    .social a:hover{color:var(--text)}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="На главную">
+        <!-- inline logo -->
+        <svg width="32" height="32" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e11d48"/><stop offset="1" stop-color="#0b3aa3"/></linearGradient></defs>
+          <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#g)"/>
+          <path d="M16 42c9 0 10-18 16-18s7 18 16 18" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="none" stroke="#8bd2ff" stroke-width="3"><path d="M22 18l5 5M36 14l6 6M44 22l4 4"/></g>
+        </svg>
+        <span>Винтерком</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Меню">☰</button>
+        <ul id="site-menu" class="menu">
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#equipment">Подвижной состав</a></li>
+          <li><a href="#cargo">Грузы</a></li>
+          <li><a href="#schedule">Скорость и график</a></li>
+          <li><a href="#route">Маршрут</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="section hero">
+      <div class="container hero-inner">
+        <h1>Ж/д перевозки <span class="accent">Москва → Якутия</span> под ваш температурный режим</h1>
+        <p class="lead">Заморозка, охлаждёнка и «плюсовые» грузы. Диапазон: <strong>-25…+5 °C</strong>.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">Запросить ставку</a>
+          <a class="btn btn-outline" href="#equipment">Посмотреть оборудование</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">Ускоренные: 2×нед — ~14 суток</span>
+          <span class="badge">Повагонные: ежедневно — ~25 дней</span>
+          <span class="badge">Темп-контроль и трекинг</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Что мы делаем</h2>
+        <div class="grid features">
+          <article class="card"><div class="icon">❄️</div><h3>Холодовая логистика</h3><p>Цепочка температуры на всём плече Москва → Республика Саха (Якутия).</p></article>
+          <article class="card"><div class="icon">📦</div><h3>Универсальные контейнеры</h3><p>20’ и 40’ для бакалеи и непродовольственных грузов.</p></article>
+          <article class="card"><div class="icon">🚆</div><h3>График под ваш бизнес</h3><p>Экспресс 2×нед (~14 суток) и повагонные ежедневно (~25 дней).</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipment" class="section alt">
+      <div class="container">
+        <h2>Подвижной состав</h2>
+        <div class="equip-grid">
+          <article class="equip">
+            <header><h3>Универсальные контейнеры</h3><p class="muted">20' и 40'</p></header>
+            <ul class="specs"><li>Типы: DC 20', DC 40'</li><li>Грузы: бакалея, непродовольственные, паллетированные</li><li>Пломбирование, растентовка по требованию</li></ul>
+          </article>
+          <article class="equip">
+            <header><h3>Рефрижераторные контейнеры</h3><p class="muted">40' High Cube</p></header>
+            <ul class="specs"><li>Температура: -25…+5 °C</li><li>Грузы: мясо, рыба, полуфабрикаты, овощи, ягоды, молочная продукция</li><li>Непрерывный лог температур, сервис на терминалах</li></ul>
+          </article>
+          <article class="equip">
+            <header><h3>Вагоны-термосы</h3><p class="muted">Универсальные (любой тип груза)</p></header>
+            <ul class="specs"><li>Подходят для <strong>заморозки</strong>, охлаждённых и «плюсовых» грузов, а также для бакалеи</li><li>Изотермическая защита; хладоаккумуляторы по задаче</li><li>Рациональны на длинных плечах</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cargo" class="section">
+      <div class="container">
+        <h2>С чем работаем</h2>
+        <div class="chips"><span class="chip">Мясо</span><span class="chip">Рыба</span><span class="chip">Полуфабрикаты</span><span class="chip">Овощи</span><span class="chip">Ягоды</span><span class="chip">Молочная продукция</span><span class="chip">Бакалея</span><span class="chip">Непродовольственные грузы</span></div>
+      </div>
+    </section>
+
+    <section id="schedule" class="section alt">
+      <div class="container">
+        <h2>Скорость и график</h2>
+        <div class="grid speeds">
+          <article class="card"><h3>Ускоренные контейнеры</h3><p class="lead"><strong>2 раза в неделю</strong> отправка</p><ul class="specs"><li>~14 суток в пути</li><li>Приоритетная обработка</li><li>Для срочных партий</li></ul></article>
+          <article class="card"><h3>Повагонная отправка</h3><p class="lead"><strong>Ежедневно</strong> выход</p><ul class="specs"><li>~25 дней в пути</li><li>Для больших объёмов</li><li>Гибкая тарификация</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="route" class="section">
+      <div class="container">
+        <h2>Маршрут Москва → Республика Саха (Якутия)</h2>
+        <p class="muted">Схема иллюстративная; фактический маршрут уточняется при бронировании.</p>
+        <div class="map-wrap" role="img" aria-label="Схема маршрута Москва — Якутск">
+          <!-- Встраиваемая «карта» (SVG) -->
+          <svg viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e11d48"/><stop offset="1" stop-color="#0b3aa3"/></linearGradient></defs>
+            <rect width="1200" height="520" fill="#0f172a"/>
+            <path d="M160,380 C320,340 520,320 700,300 C860,280 1000,240 1080,220"
+                  fill="none" stroke="url(#grad)" stroke-width="6"/>
+            <g fill="#e6eefc" font-family="system-ui,Segoe UI,Arial" font-size="18">
+              <circle cx="160" cy="380" r="6" fill="#e11d48"/><text x="170" y="375">Москва</text>
+              <circle cx="1080" cy="220" r="6" fill="#0b3aa3"/><text x="1090" y="215">Якутск</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Получить расчёт ставки</h2>
+        <form id="quote-form" class="form" aria-describedby="form-note">
+          <div class="row">
+            <div class="field"><label for="name">Компания / Имя</label><input id="name" name="name" type="text" required autocomplete="organization"></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="from">Отправление</label><input id="from" name="from" value="Москва" type="text" required></div>
+            <div class="field"><label for="to">Назначение</label><input id="to" name="to" value="Республика Саха (Якутия)" type="text" required></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="equipmentType">Тип оборудования</label>
+              <select id="equipmentType" name="equipmentType" required>
+                <option value="">Выберите…</option>
+                <option>Универсальный контейнер 20'</option>
+                <option>Универсальный контейнер 40'</option>
+                <option>Рефконтейнер 40'</option>
+                <option>Вагон-термос</option>
+              </select>
+            </div>
+            <div class="field"><label for="temperature">Температура</label><input id="temperature" name="temperature" placeholder="-18 °C / +2…+5 °C" type="text"></div>
+          </div>
+          <label for="details">Описание груза</label>
+          <textarea id="details" name="details" rows="4" placeholder="Например: рыба, 26 паллет, 20 тонн, режим -18 °C"></textarea>
+          <button class="btn btn-primary" type="submit">Отправить заявку</button>
+          <p id="form-note" class="form-note">* Демо-форма — подключите обработчик (Formspree, Netlify Forms или серверную почту).</p>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> Винтерком. Все права защищены.</small>
+      <ul class="social">
+        <li><a href="#" aria-label="Telegram">Telegram</a></li>
+        <li><a href="#" aria-label="VK">VK</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle=document.querySelector('.nav-toggle');const menu=document.querySelector('#site-menu');
+    if(navToggle&&menu){navToggle.addEventListener('click',()=>{const open=menu.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(open));});}
+    const form=document.getElementById('quote-form');
+    if(form){form.addEventListener('submit',(e)=>{e.preventDefault();const status=form.querySelector('.form-status');if(!status)return;
+      const required=[...form.querySelectorAll('[required]')];if(required.some(el=>!el.value.trim())){status.hidden=false;status.textContent='Пожалуйста, заполните обязательные поля.';return;}
+      const email=form.email.value.trim();if(!/^[\\w-.]+@([\\w-]+\\.)+[\\w-]{2,}$/.test(email)){status.hidden=false;status.textContent='Проверьте правильность email.';return;}
+      status.hidden=false;status.textContent='Спасибо! Заявка отправлена (демо). Подключите обработчик формы.';form.reset();});}
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
